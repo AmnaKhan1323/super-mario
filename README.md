@@ -1,3 +1,17 @@
+# super mario
+
+A Super Mario style browser game built with JavaScript.
+
+## Run locally
+
+Open `index.html` in a browser to play.
+
+## Author
+
+Built by [Amna Khan](https://github.com/AmnaKhan1323) — [Portfolio](https://amnakhan1323.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/amna-khan-38843b204)
+
+---
+
 # 🍄 Super Mario
 
 A browser-based platformer inspired by Super Mario — run, jump, and qualify levels while avoiding enemies to save the queen.
